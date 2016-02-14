@@ -1,5 +1,5 @@
 1. Introduction
-1. [Automated analysis of domain specific languages](2-dsl-analysis)
+1. [[Automated analysis of domain specific languages]]
 1. [SAT-based allocation](3-sat)
 1. [Monitoring data analysis](4-monitoring-data-analysis)
 1. [Dependability modeling](5-dependability-modeling)
